@@ -1,6 +1,6 @@
 // Keeps the whole app on the device so it opens and saves without internet.
 // Change VERSION whenever you change any file, so installed copies update.
-const VERSION = 'dk-1';
+const VERSION = 'dk-2';
 const FILES = ['./', 'index.html', 'style.css', 'manifest.webmanifest',
   ...['app', 'config', 'dates', 'merge', 'db', 'drive', 'tags', 'speech', 'reminders', 'export', 'insights', 'lock'].map(f => `js/${f}.js`),
   ...['mukta-latin-400', 'mukta-latin-600', 'mukta-devanagari-400', 'mukta-devanagari-600', 'rozha-one-latin-400'].map(f => `fonts/${f}-normal.woff2`),
