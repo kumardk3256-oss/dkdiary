@@ -56,6 +56,7 @@ class Form {
     this.ta.onkeydown = e => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); this.save(); } };
     root.querySelector('form').onsubmit = e => { e.preventDefault(); this.save(); };
     root.querySelector('.mic').onclick = () => this.voice();
+    root.addEventListener('pointerdown', e => { if (!e.target.closest('.primary')) return; speech.stop(); this.draw = () => {}; setTimeout(() => { delete this.draw; this.draw(); }, 800); });
     this.meta.onclick = e => this.click(e); this.meta.onchange = e => this.change(e);
     this.parse(); this.draw(); requestAnimationFrame(() => this.grow());
   }
