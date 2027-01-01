@@ -1,0 +1,6 @@
+exceljs 4.4.0 - MIT
+docx 9.23.0 - MIT
+jspdf 4.2.1 - MIT
+jspdf-autotable 5.0.9 - MIT
+@fontsource/mukta 6.0.0 - OFL-1.1
+@fontsource/rozha-one 6.0.0 - OFL-1.1
